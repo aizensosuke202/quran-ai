@@ -1,0 +1,1 @@
+Semantic search and QA engine over the Quran and Tafsir using NLP and RAG.
